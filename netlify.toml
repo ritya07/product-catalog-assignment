@@ -1,0 +1,6 @@
+[build]
+  command = "npx ng build"
+  publish = "dist/product-catalog/browser"
+
+[build.environment]
+  NODE_VERSION = "22"
