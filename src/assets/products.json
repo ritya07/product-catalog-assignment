@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 25,
+    "image": "https://images.unsplash.com/photo-1707592691247-5c3a1c7ba0e3?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2lyZWxlc3MlMjBtb3VzZXxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Ergonomic wireless mouse with smooth tracking and long battery life."
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 99.99,
+    "image": "https://m.media-amazon.com/images/I/41jBq-hgPdL._SY300_SX300_QL70_FMwebp_.jpg",
+    "description": "RGB mechanical keyboard with tactile switches and durable build."
+  },
+  {
+    "id": 3,
+    "name": "Laptop Stand",
+    "price": 30,
+    "image": "https://m.media-amazon.com/images/I/415j-CmE-7L._SY300_SX300_QL70_FMwebp_.jpg",
+    "description": "Adjustable aluminum laptop stand for ergonomic posture."
+  },
+  {
+    "id": 4,
+    "name": "Laptop charger",
+    "price": 45,
+    "image": "https://m.media-amazon.com/images/I/414m8nRsgYL._SX300_SY300_QL70_FMwebp_.jpg",
+    "description": "7-in-1 USB-C hub with HDMI, Ethernet, USB-A and card readers."
+  },
+  {
+    "id": 5,
+    "name": "1080p Webcam",
+    "price": 60,
+    "image": "https://m.media-amazon.com/images/I/61nTmIUB0LL._SY450_.jpg",
+    "description": "Full HD webcam with autofocus and dual microphones."
+  },
+    {
+    "id": 5,
+    "name": "1080p Webcam",
+    "price": 60,
+    "image": "https://m.media-amazon.com/images/I/61nTmIUB0LL._SY450_.jpg",
+    "description": "Full HD webcam with autofocus and dual microphones."
+  }
+]
